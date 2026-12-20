@@ -1,0 +1,90 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-image: linear-gradient(#4f46e5, #9333ea);
+}
+
+.card {
+    max-width: 400px;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 25px;
+    min-height: 90vh;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 900;
+}
+
+.input-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+input {
+    flex: 1;
+    border-radius: 20px;
+    border: 1px lightgray solid;
+    padding: 10px;
+}
+
+input:focus {
+    border: 1px black solid;
+}
+
+#add {
+    background-color: #4b0082;
+    color: white;
+    box-shadow: none;
+    border-radius: 20px;
+    border: none;
+}
+
+#add:hover {
+    background-color: #7e07fd;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+ul {
+    list-style-type: none;
+    padding: 20px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: lightgray;
+    border-radius: 20px;
+    margin-bottom: 5px;
+
+}
+
+li:hover {
+    cursor: pointer;
+}
+
+.delete {
+    border: none;
+    border-radius: 5px;
+    background-color: #4B0082;
+    color: white;
+}
+
+.delete:hover {
+    background-color: red;
+}
+
+button {
+    cursor: pointer;
+}
